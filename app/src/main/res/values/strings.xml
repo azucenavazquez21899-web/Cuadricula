@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Cuadricula</string>
+     <string name="relajateenestaasombrosa">Relájate en esta asombrosa playa</string>
+        <string name="descubrelosimprecionantesarrecifes">Descubre los impresionantes arrecifes</string>
+        <string name="disfutadelclima">Disfruta del clima del bosque</string>
+        <string name="sienteunabrazodeoso">Siente un abrazo de oso</string>
+        <string name="conectaconlanaturaleza">Conecta con la naturaleza</string>
+        <string name="miralosmagestuososejemplares">Mira los majestuosos ejemplares</string>
+        <string name="congelatuaburrimiento">Congela tu aburrimiento</string>
+        <string name="miralosenormescurnos">Mira los enormes cuernos</string>
+        <string name="sieneteelcalorcito">Siente el calorcito del desierto</string>
+        <string name="escuchalossonidosdelanaturaleza">Escucha los sonidos de la naturaleza</string>
+    </resources>
